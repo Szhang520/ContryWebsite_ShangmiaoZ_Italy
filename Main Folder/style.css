@@ -2,11 +2,12 @@
 html, body{
   height:100%;
   font-family:"Comic Sans MS";
+  background-color: #FCF9F0;
   margin:0 auto;
 }
 a{
   text-decoration:none;
-  color:blue;
+  color:#cf6e6e;
 }
 
 
@@ -30,14 +31,14 @@ nav a{
   flex:1;
 }
 nav a:hover{
-    background-color:blue;
+    background-color: #9AB191;
     color:white;
     transition:0.5s;
     flex: 1;
 }
 #banner{
-  background-color: #7E2524;
-  color: #3C180F;
+  background-color: #c44848;
+  color: #760B0B;
   font-family:"Lucida Handwriting";
   padding:20px;
 }
