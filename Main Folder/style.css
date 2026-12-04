@@ -10,6 +10,12 @@ a{
   color:#cf6e6e;
 }
 
+.introductio{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5%;
+}
 
 .container{
   display: flex;
@@ -37,9 +43,9 @@ nav a:hover{
     flex: 1;
 }
 #banner{
-  background-color: #c44848;
-  color: #760B0B;
-  font-family:"Lucida Handwriting";
+  background-color: #B14F4F;
+  color: #610707;
+  font-family:"Lucida";
   padding:20px;
 }
 #body{
