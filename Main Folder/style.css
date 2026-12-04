@@ -11,10 +11,11 @@ a{
 }
 
 .introductio{
+  display: block;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 5%;
+ 
+  padding: 0%;
 }
 
 .container{
@@ -56,6 +57,7 @@ nav a:hover{
 }
 #footer{
   background-color:#868859;
+  text-align:center;
   color:#292F17;
   padding:20px;
 }
