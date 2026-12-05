@@ -10,13 +10,12 @@ a{
   color:#B14F4F;
 }
 
-.introductio{
+.introduction{
   display: block;
   display: flex;
   align-items: center;
- 
-  padding: 0%;
 }
+ 
 
 .container{
   display: flex;
