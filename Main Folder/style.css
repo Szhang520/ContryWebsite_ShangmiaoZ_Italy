@@ -2,7 +2,7 @@
 html, body{
   height:100%;
   font-family:"Comic Sans MS";
-  background-color: #c2beb3;
+  background-color: #f0ead5;
   margin:0 auto;
 }
 a{
@@ -58,13 +58,12 @@ nav a:hover{
   border-radius: 5px;
   margin: 10px;
   flex: 1;
-  background-color: aquamarine;
+  background-color: #9AB191;
 }
 
 .images img{
   height: 400px;
   width: 400px;
-  /* margin: 20px; */
   padding: 10px;
 }
 
