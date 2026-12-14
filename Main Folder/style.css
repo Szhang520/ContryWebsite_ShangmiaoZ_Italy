@@ -61,6 +61,18 @@ nav a:hover{
   background-color: #9AB191;
 }
 
+.side{
+  height: 200px;
+  width: 300px;
+  padding: 12px;
+}
+
+img{
+  height: 300px;
+  width: 300px;
+  padding: 2px;
+}
+
 .images img{
   height: 400px;
   width: 300px;
