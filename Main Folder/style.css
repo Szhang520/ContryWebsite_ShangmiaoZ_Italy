@@ -28,6 +28,7 @@ nav a{
   padding:10px;
   transition:0.5s;
   flex:1;
+  font-style: oblique;
 }
 nav a:hover{
     background-color: #9AB191;
@@ -35,14 +36,26 @@ nav a:hover{
     transition:0.5s;
     flex: 1;
 }
+
+img :hover{
+
+}
 #banner{
   background-color: #B14F4F;
   color: #610707;
   font-family:"Lucida";
   padding:20px;
+  font-style: oblique;
 }
 #body{
   padding: 50px;
+}
+
+#text{
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+ 
 }
 
 /* #body h2{
@@ -51,6 +64,7 @@ nav a:hover{
   margin: 10px;
   padding: 10px;
 } */
+
 #links{
   padding:50px;
 }
@@ -73,6 +87,7 @@ img{
   height: 230px;
   width: 230px;
   padding: 2px;
+  box-shadow: #4e2a25 10px 10px;
 }
 
 .images img{
