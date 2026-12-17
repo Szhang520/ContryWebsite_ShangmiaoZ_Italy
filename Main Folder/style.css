@@ -2,7 +2,7 @@
 html, body{
   height:100%;
   font-family:"Comic Sans MS";
-  background-color: #f0ead5;
+  background-color: #f5efde;
   margin:0 auto;
 }
 a{
@@ -37,9 +37,6 @@ nav a:hover{
     flex: 1;
 }
 
-img :hover{
-
-}
 #banner{
   background-color: #B14F4F;
   color: #610707;
@@ -75,24 +72,30 @@ img :hover{
   justify-content: center;
   flex-direction: column;
   align-items: center;
-  border: solid 1px rgb(119, 37, 37);
+  border: solid 2px rgb(100, 100, 93);
   border-radius: 5px;
   margin: 10px;
   flex: 1;
-  background-color: #9AB191;
+  background-color: #b7c5a1;
 }
 
+.style{
+  box-shadow: #9e4c41 12px 12px;
+}
+
+.style2{
+  box-shadow: #65814e 10px 10px;
+}
 
 img{
   height: 230px;
   width: 230px;
   padding: 2px;
-  box-shadow: #4e2a25 10px 10px;
 }
 
 .images img{
-  height: 400px;
-  width: 300px;
+  height: 300px;
+  width: 230px;
   padding: 12px;
 }
 
