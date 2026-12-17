@@ -48,6 +48,11 @@ nav a:hover{
   padding: 50px;
 }
 
+#body2{
+  padding: 50px;
+}
+
+
 #text{
   display: flex;
   justify-content: center;
@@ -55,12 +60,19 @@ nav a:hover{
  
 }
 
-/* #body h2{
-  border: black solid 1px;
-  background-color: #f0ead5;
+#body{
+  border: rgb(122, 49, 49) solid 4px;
+  background-color: #f1cbcb;
   margin: 10px;
   padding: 10px;
-} */
+}
+
+#body2{
+  border: rgb(117, 143, 116) solid 4px;
+  background-color: #c3cfae;
+  margin: 10px;
+  padding: 10px;
+}
 
 #links{
   padding:50px;
@@ -72,11 +84,11 @@ nav a:hover{
   justify-content: center;
   flex-direction: column;
   align-items: center;
-  border: solid 2px rgb(100, 100, 93);
   border-radius: 5px;
   margin: 10px;
   flex: 1;
   background-color: #b7c5a1;
+  box-shadow: 4px 4px 10px #344228;
 }
 
 .style{
@@ -88,9 +100,15 @@ nav a:hover{
 }
 
 img{
-  height: 230px;
-  width: 230px;
+  height: 300px;
+  width: 300px;
   padding: 2px;
+}
+
+img :hover{
+  filter: grayscale(9px);
+    transition:0.5s;
+    flex: 1;
 }
 
 .images img{
@@ -107,3 +125,6 @@ img{
   padding:40px;
 }
 
+#alfredo{
+  padding-top: 80px;
+}
