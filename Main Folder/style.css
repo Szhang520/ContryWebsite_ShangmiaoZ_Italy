@@ -10,6 +10,16 @@ a{
   color:#B14F4F;
 }
 
+#a1{
+  text-decoration:none;
+  color:#B14F4F;
+}
+
+#a2{
+  text-decoration: none;
+  color:#6c8661;
+}
+
 .container{
   display: flex;
 }
@@ -61,14 +71,14 @@ nav a:hover{
 }
 
 #body{
-  border: rgb(122, 49, 49) solid 4px;
+  border: rgb(122, 49, 49) dotted 4px;
   background-color: #f1cbcb;
   margin: 10px;
   padding: 10px;
 }
 
 #body2{
-  border: rgb(117, 143, 116) solid 4px;
+  border: rgb(117, 143, 116) dotted 4px;
   background-color: #c3cfae;
   margin: 10px;
   padding: 10px;
@@ -100,8 +110,8 @@ nav a:hover{
 }
 
 img{
-  height: 300px;
-  width: 300px;
+  height: 200px;
+  width: 200px;
   padding: 2px;
 }
 
