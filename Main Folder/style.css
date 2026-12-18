@@ -113,28 +113,30 @@ img{
   height: 200px;
   width: 200px;
   padding: 2px;
+  margin-bottom: 20px;
+  filter:saturate(0.3);
+  transition: 0.3s;
 }
 
-img :hover{
-  filter: grayscale(9px);
-    transition:0.5s;
-    flex: 1;
+img:hover{
+  filter:saturate(1.4);
 }
 
 .images img{
   height: 300px;
   width: 230px;
   padding: 12px;
+  filter:saturate(0.3);
+  transition: 0.3s;
 }
 
+.images img:hover{
+  filter:saturate(1.4);
+}
 
 #footer{
   background-color:#868859;
   text-align:center;
   color:#292F17;
   padding:40px;
-}
-
-#alfredo{
-  padding-top: 80px;
 }
