@@ -4,12 +4,15 @@ html, body{
   font-family:"Comic Sans MS";
   background-color: #f5efde;
   margin:0 auto;
+
+/* nav text */
 }
 a{
   text-decoration:none;
   color:#B14F4F;
 }
 
+/* caption text color */
 #a1{
   text-decoration:none;
   color:#B14F4F;
@@ -33,6 +36,7 @@ a{
   justify-content: center;
 }
 
+/* nav bar */
 nav a{
   text-align:center;
   padding:10px;
@@ -54,6 +58,8 @@ nav a:hover{
   padding:20px;
   font-style: oblique;
 }
+
+/* spacing */
 #body{
   padding: 50px;
 }
@@ -62,6 +68,9 @@ nav a:hover{
   padding: 50px;
 }
 
+#links{
+  padding:50px;
+}
 
 #text{
   display: flex;
@@ -70,6 +79,7 @@ nav a:hover{
  
 }
 
+/* body div decoration */
 #body{
   border: rgb(122, 49, 49) dotted 4px;
   background-color: #f1cbcb;
@@ -84,10 +94,7 @@ nav a:hover{
   padding: 10px;
 }
 
-#links{
-  padding:50px;
-}
-
+/* image html  */
 .images{
   display: flex;
   text-align: center;
@@ -101,6 +108,7 @@ nav a:hover{
   box-shadow: 4px 4px 10px #344228;
 }
 
+/* image shadows not image.html */
 .style{
   box-shadow: #9e4c41 12px 12px;
 }
@@ -109,15 +117,18 @@ nav a:hover{
   box-shadow: #65814e 10px 10px;
 }
 
+/* image decorations, all imgs  */
 img{
   height: 200px;
   width: 200px;
   padding: 2px;
   margin-bottom: 20px;
+  /* filter */
   filter:saturate(0.3);
   transition: 0.3s;
 }
 
+ /* filter */
 img:hover{
   filter:saturate(1.4);
 }
@@ -126,10 +137,12 @@ img:hover{
   height: 300px;
   width: 230px;
   padding: 12px;
+   /* filter */
   filter:saturate(0.3);
   transition: 0.3s;
 }
 
+ /* filter */
 .images img:hover{
   filter:saturate(1.4);
 }
